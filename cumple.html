@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Liz ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- PETALOS -->
+    <div id="petals-container"></div>
+
+    <!-- MUSICA -->
+    <button id="music-btn">
+        🎵
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="jkve.mp4" type="audio/mp3">
+    </audio>
+
+    <!-- BIENVENIDA -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Feliz Cumpleaños Liz ❤️</h1>
+
+            <p class="intro">
+                Hay personas que pasan por nuestra vida y dejan recuerdos.
+                <br><br>
+
+                Y hay personas que, sin darse cuenta,
+                la hacen más bonita simplemente por estar en ella.
+                <br><br>
+
+                Hoy quiero celebrar a la persona que hizo mi vida más especial
+                desde que la conocí.
+                <br><br>
+
+                Feliz cumpleaños, Liz ❤️
+            </p>
+
+            <a href="#countdown" class="btn">
+                ✨ Abrir Carta ✨
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CUENTA REGRESIVA -->
+
+    <section id="countdown" class="section">
+
+        <h2>⏳ Cuenta regresiva</h2>
+
+        <div class="countdown-container">
+
+            <div class="time-box">
+                <span id="days">00</span>
+                <p>Días</p>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <p>Horas</p>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <p>Minutos</p>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <p>Segundos</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VIAJE EN EL TIEMPO -->
+
+    <section class="section">
+
+        <h2>📖 Un pequeño viaje en el tiempo</h2>
+
+        <div class="photo-block">
+
+            <img src="pequeña.jpg" alt="Liz pequeña">
+
+            <p>
+                🌷 Desde pequeña ya tenías esa sonrisa capaz de alegrar los días
+                de quienes te rodean.
+            </p>
+
+        </div>
+
+        <div class="transition-text">
+
+            ✨ El tiempo pasó, pero hay cosas que nunca cambiaron:
+            tu esencia, tu alegría y la forma en que haces más bonitos los días
+            de quienes te conocen.
+
+        </div>
+
+        <div class="photo-block">
+
+            <img src="liz.jpg" alt="Liz actual">
+
+            <p>
+                ❤️ Y hoy, a tus 17 años,
+                sigues siendo una de las personas más especiales
+                que he conocido.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CARTA -->
+
+    <section class="section">
+
+        <h2>💌 Carta para Liz</h2>
+
+        <div class="letter">
+
+            <p>
+
+                Querida Liz,
+
+                <br><br>
+
+                Hoy cumples 17 años y quería aprovechar este momento
+                para recordarte lo especial que eres.
+
+                <br><br>
+
+                Todavía recuerdo aquel ensayo de la banda
+                cuando me acerqué a preguntarte si te sabías las canciones.
+
+                <br><br>
+
+                Nunca imaginé que una pregunta tan simple terminaría siendo
+                el inicio de tantas conversaciones y recuerdos.
+
+                <br><br>
+
+                Desde que te conocí has alegrado mis días.
+
+                <br><br>
+
+                Admiro tu forma de ser,
+                tu fuerza para salir adelante
+                y la manera en que enfrentas cada reto.
+
+                <br><br>
+
+                Gracias por cada sonrisa,
+                cada conversación
+                y cada momento compartido.
+
+                <br><br>
+
+                Feliz cumpleaños, Liz.
+
+                <br><br>
+
+                Con mucho cariño,
+
+                <br><br>
+
+                <strong>Alex ❤️</strong>
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- 17 RAZONES -->
+
+    <section class="section">
+
+        <h2>🌹 17 razones por las que eres especial</h2>
+
+        <div class="reasons-grid">
+
+            <div class="reason">1. Tu sonrisa.</div>
+            <div class="reason">2. Tu fortaleza.</div>
+            <div class="reason">3. Tu sinceridad.</div>
+            <div class="reason">4. Tu alegría.</div>
+            <div class="reason">5. Tu forma de ser.</div>
+            <div class="reason">6. Tu valentía.</div>
+            <div class="reason">7. Tu inteligencia.</div>
+            <div class="reason">8. Tu amabilidad.</div>
+            <div class="reason">9. Tu perseverancia.</div>
+            <div class="reason">10. Tu autenticidad.</div>
+            <div class="reason">11. Tu energía.</div>
+            <div class="reason">12. Tu nobleza.</div>
+            <div class="reason">13. Tu forma de escuchar.</div>
+            <div class="reason">14. Tu apoyo.</div>
+            <div class="reason">15. Tu manera de seguir adelante.</div>
+            <div class="reason">16. Tu esencia.</div>
+            <div class="reason">17. Porque eres Liz ❤️</div>
+
+        </div>
+
+    </section>
+
+    
+
+<section class="section">
+
+    <h2>❤️ Algo que quiero decirte</h2>
+
+    <div class="letter">
+
+        <p id="randomPhrase">
+            Presiona el botón para leer algo especial.
+        </p>
+
+        <button class="secret-btn" onclick="newPhrase()">
+            ❤️ Mostrar mensaje
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <!-- MENSAJE SECRETO -->
+
+    <section class="section">
+
+        <h2>💌 Lee esto cuando necesites sonreír</h2>
+
+        <button class="secret-btn" onclick="toggleSecret()">
+            Abrir mensaje
+        </button>
+
+        <div id="secret-message">
+
+            <p>
+
+                Si algún día te sientes triste,
+                recuerda esto:
+
+                <br><br>
+
+                Eres más fuerte de lo que crees,
+                más especial de lo que imaginas
+                y has alegrado mi vida desde el día en que te conocí,
+                Nunca pero nunca dejes de sonreir, que tu risa se escuche
+                hasta en tres cuadras, que tu forma de ser nunca cambie
+                que tu forma de alegrar la vida de los que te rodean nunca cambie 
+                eres muy especial para mi y lo sabes desde el primer dia, gracias
+                por siempre estar te admiro mucho,y sabes que cuentas conmigo siempre 
+                nunca dejes que el brillo de tus ojos se apaque porque el brillo de tus ojos, 
+                son como el brillo de la luna alumbran la vida como la luna alumbra la noche mas oscura 
+
+                <br><br>
+
+                Nunca dejes de sonreír ❤️
+
+            </p>
+
+        </div>
+
+    </section>
+    <section class="section">
+
+    <h2>🔒 Mensaje especial</h2>
+
+    <button class="secret-btn" onclick="unlockMessage()">
+        🔑 Desbloquear
+    </button>
+
+    <div id="lockedMessage"
+         style="display:none; margin-top:20px;">
+
+        <div class="letter">
+
+            <p>
+
+                Si tuviera que volver a elegir
+                a quién conocer aquel día
+                en el ensayo de la banda...
+
+                volvería a acercarme
+                y volvería a preguntarte
+                si te sabías las canciones.
+
+                Porque esa simple pregunta
+                terminó convirtiéndose
+                en historias y risas que el dia 
+                de hoy agradesco demaciado no me arepentiria 
+                nunca de haberte conocido porque gracias a 
+                ese dia hoy conosco a una persona muy especial 
+                en mi vida nunca habia conocido y nunca habia pensado 
+                conocer a una persona tan maravillosa cono lo eres tu 
+                con tu forma de ser , ocupas una gran parte en mi corazon 
+                porque te ganaste mi confianza y mi cariño y de verdad agradezco
+                el dia que fui a ese ensayo de la banda y nunca olvidare como todo 
+                comenzocon unas simples palabras ...  "te sabes las canciones" 
+
+                ❤️
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- SORPRESA FINAL -->
+
+    <section class="section final-section">
+
+        <h2>🎁 Sorpresa Final</h2>
+
+        <p class="final-text">
+
+            Entre todas las fechas del año,
+            me alegra que exista el 21 de junio,
+            porque gracias a ese día llegó alguien
+            que hizo mi vida más bonita.y espero que este 
+            dia te lo pases super bien y sea un dia especial
+            y sea totalmente diferente a los demas cumpleaños tkm
+
+            <br><br>
+
+            Feliz cumpleaños Liz ❤️
+
+        </p>
+
+        <button class="gift-btn" onclick="launchConfetti()">
+            🎉 Abrir regalo 🎉
+        </button>
+
+        <div id="confetti-container"></div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Hecho con mucho cariño para Liz ❤️
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

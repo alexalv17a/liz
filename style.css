@@ -1,0 +1,476 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+        180deg,
+        #081b3a 0%,
+        #1a2b55 35%,
+        #3d1734 70%,
+        #5c1122 100%
+    );
+    color:white;
+    overflow-x:hidden;
+}
+
+/* =========================
+   SCROLL
+========================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#081b3a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff4d6d;
+    border-radius:20px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:5rem;
+    margin-bottom:30px;
+    color:#ffccd5;
+    text-shadow:
+        0 0 10px #ff4d6d,
+        0 0 25px #ff4d6d;
+}
+
+.intro{
+    font-size:1.2rem;
+    line-height:2;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:25px;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn,
+.secret-btn,
+.gift-btn{
+
+    display:block;
+
+    width:fit-content;
+
+    margin:30px auto 0 auto;
+
+    padding:15px 30px;
+
+    border:none;
+    border-radius:40px;
+
+    cursor:pointer;
+
+    text-decoration:none;
+    font-weight:600;
+    font-size:1rem;
+
+    color:white;
+
+    background:linear-gradient(
+        45deg,
+        #ff4d6d,
+        #ff758f
+    );
+
+    transition:.3s;
+}
+{ 
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+
+    border:none;
+    border-radius:40px;
+
+    cursor:pointer;
+
+    text-decoration:none;
+    font-weight:600;
+    font-size:1rem;
+
+    color:white;
+
+    background:linear-gradient(
+        45deg,
+        #ff4d6d,
+        #ff758f
+    );
+
+    transition:.3s;
+  }
+
+.btn:hover,
+.secret-btn:hover,
+.gift-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 25px rgba(255,77,109,.8);
+}
+
+/* =========================
+   BOTÓN MÚSICA
+========================= */
+
+#music-btn{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:65px;
+    height:65px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#ff4d6d;
+    color:white;
+
+    font-size:1.5rem;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+    box-shadow:
+        0 0 15px #ff4d6d,
+        0 0 30px #ff4d6d;
+
+    transition:.3s;
+}
+
+#music-btn:hover{
+    transform:scale(1.1);
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.section{
+    padding:90px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#ffd6de;
+}
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.countdown-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.time-box{
+
+    width:140px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.12);
+}
+
+.time-box span{
+    display:block;
+    font-size:2.5rem;
+    font-weight:bold;
+    color:#ffccd5;
+}
+
+.time-box p{
+    margin-top:10px;
+}
+
+/* =========================
+   FOTOS
+========================= */
+
+.photo-block{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.photo-block img{
+
+    width:100%;
+    max-width:600px;
+
+    border-radius:25px;
+
+    border:4px solid rgba(255,255,255,.2);
+
+    box-shadow:
+        0 0 20px rgba(255,255,255,.2),
+        0 0 40px rgba(255,77,109,.4);
+}
+
+.photo-block p{
+    margin-top:20px;
+    font-size:1.1rem;
+}
+
+.transition-text{
+
+    text-align:center;
+
+    max-width:800px;
+
+    margin:40px auto;
+
+    font-size:1.2rem;
+
+    color:#ffd6de;
+}
+
+/* =========================
+   CARTA
+========================= */
+
+.letter{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    backdrop-filter:blur(12px);
+
+    line-height:2;
+
+    font-size:1.1rem;
+
+    border:1px solid rgba(255,255,255,.15);
+}
+
+/* =========================
+   17 RAZONES
+========================= */
+
+.reasons-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.reason{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    border:1px solid rgba(255,255,255,.12);
+}
+
+.reason:hover{
+    transform:translateY(-5px);
+    background:rgb(51, 30, 248);
+}
+
+/* =========================
+   MENSAJE SECRETO
+========================= */
+
+#secret-message{
+
+    display:none;
+
+    margin-top:25px;
+
+    background:rgba(255,255,255,.08);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    line-height:1.8;
+}
+
+/* =========================
+   FINAL
+========================= */
+
+.final-section{
+    text-align:center;
+}
+
+.final-text{
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:2;
+
+    font-size:1.2rem;
+}
+
+/* =========================
+   CONFETI
+========================= */
+
+#confetti-container{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+/* =========================
+   PÉTALOS
+========================= */
+
+#petals-container{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:-1;
+}
+
+.petal{
+
+    position:absolute;
+
+    top:-50px;
+
+    font-size:24px;
+
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+
+    from{
+        transform:
+        translateY(0)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translateY(110vh)
+        rotate(360deg);
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    text-align:center;
+
+    padding:40px;
+
+    color:#ffc2cf;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .intro{
+        font-size:1rem;
+    }
+
+    .section h2{
+        font-size:2rem;
+    }
+
+    .time-box{
+        width:120px;
+    }
+
+    .letter{
+        font-size:1rem;
+    }
+
+}
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
